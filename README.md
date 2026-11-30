@@ -10,17 +10,7 @@ This Kotlin app demonstrates how to build a checkout flow with the Reepay Checko
 
 ### Option 1: Load CheckoutSheet dependency through Jitpack
 
-(This is the default configuration)
-
-Make sure the `dependencyResolutionManagement` code block is uncommented in `settings.gradle.kts`
-
-Uncomment the Reepay Checkout Sheet SDK dependency in `build.gradle.kts`, and replace `TAG` with the desired version number (e.g. `1.0.2`)
-
-```
-implementation("com.github.reepay:reepay-android-checkout-sheet:TAG")
-```
-
-Run the project
+JitPack is configured by default in [settings.gradle.kts](settings.gradle.kts). Run the project with the SDK version already declared in [ReepayCheckoutSheetDemo/build.gradle.kts](ReepayCheckoutSheetDemo/build.gradle.kts). To use a different SDK release, change the version on that dependency.
 
 ### Option 2: Load CheckoutSheet manually
 
