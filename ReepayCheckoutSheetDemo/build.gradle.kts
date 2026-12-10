@@ -9,7 +9,7 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.billwerk.checkoutsheetdemo"
+        applicationId = "com.reepay.checkoutsheetdemo"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

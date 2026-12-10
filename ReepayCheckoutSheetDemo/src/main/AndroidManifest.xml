@@ -50,7 +50,7 @@
                 <category android:name="android.intent.category.BROWSABLE" />
 
                 <!-- Define the custom scheme -->
-                <data android:scheme="reepaydemoapp" />
+                <data android:scheme="com.reepay.checkoutsheetdemo" android:host="checkout-return" />
                 <!--<data android:mimeType="text/plain" />-->
             </intent-filter>
         </activity>

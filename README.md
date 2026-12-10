@@ -28,3 +28,7 @@ Uncomment the dependency in `build.gradle.kts`
 ```
 implementation(project(":checkout"))
 ```
+
+## Payment app returns
+
+Set `session_data.alternative_return_url` to `com.reepay.checkoutsheetdemo://checkout-return` when creating a session for this demo. Sessions for older builds use the `reepaydemoapp` scheme.
